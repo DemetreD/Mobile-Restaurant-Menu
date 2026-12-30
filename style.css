@@ -32,3 +32,22 @@ body {
   flex-direction: column;
   justify-content: center;
 }
+
+/* MAIN STYLES */
+.main {
+  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu-emoji {
+  font-size: 64px;
+  opacity: 0.72;
+}
