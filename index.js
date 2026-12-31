@@ -1,5 +1,7 @@
 import { menuArray } from "./data.js";
 
+const modal = document.querySelector(".payment-modal");
+const orderDetails = document.querySelector(".your-order");
 const menuHtml = menuArray
   .map((item) => {
     return `
@@ -22,7 +24,7 @@ const orderArray = [];
 
 document.querySelector(".main").addEventListener("click", (e) => {
   if (e.target.classList.contains("add-btn")) {
-    document.querySelector(".your-order").classList.remove("hidden");
+    orderDetails.classList.remove("hidden");
     const buttonId = Number(e.target.dataset.id);
     const selectedItem = menuArray.find((item) => {
       return item.id === buttonId;
@@ -65,5 +67,15 @@ document.querySelector(".order-items").addEventListener("click", (e) => {
 document
   .querySelector(".complete-order-btn")
   .addEventListener("click", function () {
-    document.querySelector(".payment-modal").showModal();
+    modal.showModal();
   });
+
+document.querySelector(".payment-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  const name = document.querySelector('input[name="name"]').value;
+  modal.close();
+  orderDetails.classList.add("hidden");
+  const message = `<p>Thanks, ${name}! Your order is on its way!</p>`;
+  document.querySelector(".order-confirmation").innerHTML = message;
+});

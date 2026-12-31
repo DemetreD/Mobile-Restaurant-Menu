@@ -160,3 +160,15 @@ body {
   padding: 0.6rem 1rem;
   font-size: 18px;
 }
+
+.order-confirmation {
+  padding: 40px;
+  margin-top: 1rem;
+  background-color: #ecfdf5;
+  text-align: center;
+}
+
+.order-confirmation p {
+  font-size: 25px;
+  font-weight: 400;
+}
