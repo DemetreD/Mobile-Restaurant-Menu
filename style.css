@@ -122,3 +122,14 @@ body {
   font-size: 20px;
   margin-left: auto;
 }
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #bbbbbb;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
