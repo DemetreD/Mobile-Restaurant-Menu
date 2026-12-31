@@ -7,10 +7,10 @@ const menuHtml = menuArray
             <div class="menu-emoji">${item.emoji}</div>
             <div class="menu-info">
                 <h2>${item.name}</h2>
-                <p>${item.ingredients}</p>
+                <p class="menu-item-ingredients">${item.ingredients}</p>
                 <p>$${item.price}</p>
-                <button class="add-btn" data-id="${item.id}">+</button>
             </div>
+                <button class="add-btn" data-id="${item.id}">+</button>
         </div>
     `;
   })
