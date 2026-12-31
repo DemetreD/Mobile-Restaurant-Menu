@@ -61,3 +61,9 @@ document.querySelector(".order-items").addEventListener("click", (e) => {
     renderOrder(orderArray);
   }
 });
+
+document
+  .querySelector(".complete-order-btn")
+  .addEventListener("click", function () {
+    document.querySelector(".payment-modal").showModal();
+  });

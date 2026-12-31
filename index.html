@@ -33,6 +33,29 @@
       </section>
     </div>
 
+    <dialog class="payment-modal">
+      <h2 class="modal-title">Enter card details</h2>
+      <form action="" class="payment-form">
+        <input type="text" name="name" placeholder="Enter your name" required />
+        <input
+          type="text"
+          name="cardNumber"
+          inputmode="numeric"
+          placeholder="Enter card number"
+          required
+        />
+        <input
+          type="text"
+          name="cvv"
+          inputmode="numeric"
+          placeholder="Enter CVV"
+          maxlength="3"
+          required
+        />
+        <button type="submit" class="pay-btn">Pay</button>
+      </form>
+    </dialog>
+
     <script type="module" src="./index.js"></script>
   </body>
 </html>

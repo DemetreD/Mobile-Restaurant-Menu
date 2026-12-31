@@ -85,7 +85,8 @@ body {
   margin-bottom: 1rem;
 }
 
-.complete-order-btn {
+.complete-order-btn,
+.pay-btn {
   width: 100%;
   background-color: #16db99;
   color: #fff;
@@ -132,4 +133,30 @@ body {
 
 .hidden {
   display: none;
+}
+
+/* MODAL STYLES */
+.modal-title {
+  margin-bottom: 1rem;
+}
+.payment-modal {
+  width: 90%;
+  max-width: 400px;
+  padding: 30px;
+  margin: auto;
+  text-align: center;
+  border-radius: 3px;
+  border: none;
+  box-shadow: 5.19px 5.19px 255.44px 0px #00000080;
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.payment-form input {
+  padding: 0.6rem 1rem;
+  font-size: 18px;
 }
